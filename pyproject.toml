@@ -1,0 +1,6 @@
+[project]
+name = "loopdelta-lab"
+version = "0.1.0"
+description = "Toy simulation of LoopDelta: sensitivity-weighted internal bit allocation for cross-loop residual KV codecs"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
